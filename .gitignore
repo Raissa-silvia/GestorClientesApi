@@ -360,6 +360,7 @@ MigrationBackup/
 .ionide/
 
 # Fody - auto-generated XML schema
-FodyWeavers.xsd*.db
+FodyWeavers.xsd
+*.db
 *.db-shm
 *.db-wal
